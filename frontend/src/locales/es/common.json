@@ -1,0 +1,12 @@
+{
+  "brand": { "name": "BadBit Solver", "subtitle": "Solver Lab" },
+  "nav": { "dashboard": "Dashboard", "import": "Importar", "hands": "Manos", "replay": "Replay", "settings": "Configuración", "logout": "Salir" },
+  "auth": { "title": "Bienvenido a BadBit Solver", "login": "Iniciar sesión", "register": "Registro", "email": "Correo", "password": "Contraseña", "submit": "Continuar" },
+  "dashboard": { "title": "Dashboard Estratégico", "hands": "Manos importadas", "sessions": "Sesiones", "platforms": "Plataformas", "leaks": "Leak Finder", "quickActions": "Acciones rápidas" },
+  "import": { "title": "Importar Hand History", "upload": "Subir .txt", "paste": "Pega el historial", "preview": "Vista previa", "submit": "Importar ahora" },
+  "hands": { "title": "Lista de manos", "search": "Buscar mesa o torneo", "result": "Resultado", "open": "Abrir replay" },
+  "replay": { "title": "Replay de mano", "previous": "Mano anterior", "next": "Siguiente mano", "summary": "Resumen", "pot": "Bote" },
+  "settings": { "title": "Configuración", "language": "Idioma", "theme": "Tema", "currency": "Moneda de visualización", "timezone": "Zona horaria", "dateFormat": "Formato de fecha", "numberFormat": "Formato numérico", "save": "Guardar preferencias" },
+  "themes": { "dark": "Oscuro", "light": "Claro" },
+  "onboarding": { "generalTitle": "Bienvenido a BadBit Solver", "step1Title": "Importa tus manos", "step1Text": "Sube archivos .txt o pega tu historial de manos para convertir sesiones reales en análisis estratégico.", "step2Title": "Revisa cada decisión", "step2Text": "Usa el replay visual para seguir cada acción calle por calle y entender el bote, stacks y showdown.", "step3Title": "Detecta tus leaks", "step3Text": "El sistema resalta patrones repetitivos, spots problemáticos y oportunidades claras de mejora.", "step4Title": "Estudia con más claridad", "step4Text": "Dashboard, filtros y métricas te ayudan a convertir volumen de manos en mejores decisiones.", "step5Title": "Personaliza tu experiencia", "step5Text": "Elige idioma, tema, moneda y zona horaria para usar BadBit Solver a tu manera.", "next": "Siguiente", "back": "Atrás", "skip": "Omitir", "start": "Comenzar ahora", "dontShow": "No mostrar nuevamente" }
+}

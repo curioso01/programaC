@@ -1,0 +1,12 @@
+{
+  "brand": { "name": "BadBit Solver", "subtitle": "Poker Intelligence Platform" },
+  "nav": { "dashboard": "仪表盘", "import": "导入", "hands": "手牌", "replay": "回放", "settings": "设置", "logout": "退出" },
+  "auth": { "title": "欢迎使用 BadBit Solver", "login": "登录", "register": "注册", "email": "邮箱", "password": "密码", "submit": "继续" },
+  "dashboard": { "title": "策略仪表盘", "hands": "已导入手牌", "sessions": "会话", "platforms": "平台", "leaks": "漏洞分析", "quickActions": "快捷操作" },
+  "import": { "title": "导入手牌记录", "upload": "上传 .txt", "paste": "粘贴手牌记录", "preview": "解析预览", "submit": "立即导入" },
+  "hands": { "title": "手牌列表", "search": "搜索牌桌或锦标赛", "result": "结果", "open": "打开回放" },
+  "replay": { "title": "手牌回放", "previous": "上一手", "next": "下一手", "summary": "复盘总结", "pot": "底池" },
+  "settings": { "title": "设置", "language": "语言", "theme": "主题", "currency": "显示货币", "timezone": "时区", "dateFormat": "日期格式", "numberFormat": "数字格式", "save": "保存偏好" },
+  "themes": { "dark": "深色", "light": "浅色" },
+  "onboarding": { "generalTitle": "欢迎使用 BadBit Solver", "step1Title": "导入你的手牌记录", "step1Text": "上传 .txt 文件或粘贴手牌记录，将真实对局转化为策略分析。", "step2Title": "复盘每一个决策", "step2Text": "使用可视化回放逐街查看行动，更清楚地理解底池、筹码和摊牌结果。", "step3Title": "发现你的漏洞", "step3Text": "系统会自动标记重复出现的问题场景、关键漏洞和可提升机会。", "step4Title": "更清晰地学习", "step4Text": "通过仪表盘、筛选器和指标，把大量手牌数据转化为更好的决策。", "step5Title": "自定义你的体验", "step5Text": "选择语言、主题、货币和时区，打造适合你的 BadBit Solver 使用体验。", "next": "下一步", "back": "上一步", "skip": "跳过", "start": "立即开始", "dontShow": "不再显示" }
+}

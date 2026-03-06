@@ -1,0 +1,12 @@
+{
+  "brand": { "name": "BadBit Solver", "subtitle": "GTO Workspace" },
+  "nav": { "dashboard": "Dashboard", "import": "Importar", "hands": "Mãos", "replay": "Replay", "settings": "Configurações", "logout": "Sair" },
+  "auth": { "title": "Bem-vindo ao BadBit Solver", "login": "Entrar", "register": "Cadastro", "email": "E-mail", "password": "Senha", "submit": "Continuar" },
+  "dashboard": { "title": "Dashboard Estratégico", "hands": "Mãos importadas", "sessions": "Sessões", "platforms": "Plataformas", "leaks": "Leak Finder", "quickActions": "Ações rápidas" },
+  "import": { "title": "Importar Hand History", "upload": "Enviar .txt", "paste": "Cole o histórico", "preview": "Prévia do parser", "submit": "Importar agora" },
+  "hands": { "title": "Lista de mãos", "search": "Buscar mesa ou torneio", "result": "Resultado", "open": "Abrir replay" },
+  "replay": { "title": "Replay da mão", "previous": "Mão anterior", "next": "Próxima mão", "summary": "Resumo", "pot": "Pote" },
+  "settings": { "title": "Configurações", "language": "Idioma", "theme": "Tema", "currency": "Moeda de exibição", "timezone": "Fuso horário", "dateFormat": "Formato de data", "numberFormat": "Formato numérico", "save": "Salvar preferências" },
+  "themes": { "dark": "Escuro", "light": "Claro" },
+  "onboarding": { "generalTitle": "Bem-vindo ao BadBit Solver", "step1Title": "Importe suas mãos", "step1Text": "Envie arquivos .txt ou cole o histórico de mãos para transformar sessões reais em análise estratégica.", "step2Title": "Revise cada decisão", "step2Text": "Use o replay visual para acompanhar ações street por street, entender o pot, stacks e showdown.", "step3Title": "Encontre seus leaks", "step3Text": "O sistema destaca padrões recorrentes, spots problemáticos e oportunidades claras de melhoria.", "step4Title": "Estude com mais clareza", "step4Text": "Dashboard, filtros e métricas ajudam você a transformar volume de mãos em decisões mais inteligentes.", "step5Title": "Personalize sua experiência", "step5Text": "Escolha idioma, tema, moeda e fuso horário para usar o BadBit Solver do seu jeito.", "next": "Próximo", "back": "Voltar", "skip": "Pular", "start": "Começar agora", "dontShow": "Não mostrar novamente" }
+}

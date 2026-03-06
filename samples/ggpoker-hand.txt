@@ -1,0 +1,21 @@
+Poker Hand #GGP777001: Hold'em No Limit (1/2) - 2026/02/24 18:30:00
+Table 'BadBit Prime' 6-max
+Seat 1: Hero (100)
+Seat 2: VillainA (120)
+Seat 3: VillainB (95)
+Dealt to Hero [As Kd]
+Hero: raises 3 to 5
+VillainA: calls 5
+VillainB: folds
+*** FLOP *** [Ah 7d 2c]
+Hero: bets 6
+VillainA: calls 6
+*** TURN *** [Ah 7d 2c] [Qs]
+Hero: checks
+VillainA: bets 10
+Hero: calls 10
+*** RIVER *** [Ah 7d 2c Qs] [Kc]
+Hero: bets 20
+VillainA: folds
+Hero collected 45
+Board [Ah 7d 2c Qs Kc]
