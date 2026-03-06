@@ -1,0 +1,12 @@
+{
+  "brand": { "name": "BadBit Solver", "subtitle": "Poker Intelligence Platform" },
+  "nav": { "dashboard": "Dashboard", "import": "Import", "hands": "Hands", "replay": "Replay", "settings": "Settings", "logout": "Logout" },
+  "auth": { "title": "Welcome to BadBit Solver", "login": "Login", "register": "Register", "email": "Email", "password": "Password", "submit": "Continue" },
+  "dashboard": { "title": "Strategic Dashboard", "hands": "Hands Imported", "sessions": "Sessions", "platforms": "Platforms", "leaks": "Leak Finder", "quickActions": "Quick Actions" },
+  "import": { "title": "Import Hand History", "upload": "Upload .txt", "paste": "Paste hand history", "preview": "Parsing preview", "submit": "Import now" },
+  "hands": { "title": "Hands List", "search": "Search table or tournament", "result": "Result", "open": "Open replay" },
+  "replay": { "title": "Hand Replay", "previous": "Previous hand", "next": "Next hand", "summary": "Review summary", "pot": "Pot" },
+  "settings": { "title": "Settings", "language": "Language", "theme": "Theme", "currency": "Display currency", "timezone": "Timezone", "dateFormat": "Date format", "numberFormat": "Number format", "save": "Save preferences" },
+  "themes": { "dark": "Dark", "light": "Light" },
+  "onboarding": { "generalTitle": "Welcome to BadBit Solver", "step1Title": "Import your hands", "step1Text": "Upload .txt files or paste your hand history to turn real sessions into strategic analysis.", "step2Title": "Review every decision", "step2Text": "Use visual replay to follow actions street by street and understand pot size, stacks, and showdown.", "step3Title": "Find your leaks", "step3Text": "The system highlights recurring patterns, problematic spots, and clear improvement opportunities.", "step4Title": "Study with more clarity", "step4Text": "Dashboards, filters, and metrics help you turn hand volume into better decisions.", "step5Title": "Make it yours", "step5Text": "Choose language, theme, currency, and time zone to tailor BadBit Solver to your workflow.", "next": "Next", "back": "Back", "skip": "Skip", "start": "Start now", "dontShow": "Don't show again" }
+}
